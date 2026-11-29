@@ -1,0 +1,14 @@
+internal/provider/provider_test_helper.go
+  h_5f168b124b55ba 156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2123c074cd2cfa0a60017c3c00b8a7919c93feb6",
+  "prompts": {},
+  "humans": {
+    "h_5f168b124b55ba": {
+      "author": "Brenno Oliveira <brenno@bsd.com.br>"
+    }
+  }
+}
