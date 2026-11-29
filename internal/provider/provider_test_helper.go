@@ -153,7 +153,7 @@ func startEmulatorForTest(t *testing.T, testName string) string {
 
 	//#nosec G204 -- binPath and fwPath are controlled test harness inputs
 	// nosemgrep: go.lang.security.audit.dangerous-exec-command.dangerous-exec-command, go_subproc_rule-subproc
-	cmd := exec.CommandContext(t.Context(), binPath, "boot", "-http", "127.0.0.1:0", fwPath)
+	cmd := exec.CommandContext(t.Context(), binPath, "boot", "-mgmt-port", "5", "-http", "127.0.0.1:0", fwPath)
 	pr, pw := io.Pipe()
 	cmd.Stdout = pw
 	cmd.Stderr = pw
